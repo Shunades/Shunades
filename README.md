@@ -2,28 +2,29 @@
 
 I'm Karl Louwen Alilio, a graduate from the Technological University of the Philippines.
 
-I mostly work on backend development — Python, JavaScript, databases, and building REST APIs.
+I mostly work on backend development — Python, JavaScript, PHP, databases, and building REST APIs. I'm also really interested in networking, hardware, and how systems communicate under the hood.
 
-I'm also into Game Development — Godot, Unity, Aseprite.
+Aside from web and hardware systems, I'm into Game Development — Godot (GDScript), Unity, and pixel art with Aseprite.
 
-This is where I upload my web applications, backend systems, and things I'm currently working on. Everything here is built from scratch.
+This is where I upload my web applications, backend systems, game projects, and hardware experiments. Everything here is built from scratch.
 
 ---
 
 ### Tools & Tech
 
-* Python (Flask), JavaScript
-* MySQL & relational database design
-* REST APIs, HTML, CSS, Git
-* Godot, Aseprite
+* **Backend & Web:** Python (Flask), JavaScript, PHP, MySQL, REST APIs, Git & GitHub
+* **Game Dev:** Godot Engine (GDScript), Unity, Aseprite
+* **Networking & Hardware:** Cisco Packet Tracer, Arduino & IoT integration, PCB Prototyping
 
 ---
 
 ### A Bit About Me
 
-* 🔧 I enjoy tinkering with devices and exploring what different tech can do
+* 🔧 I enjoy tinkering with hardware, devices, and exploring what different tech can do
+* 🌐 Fascinated by computer networking and how data moves between systems
 * 🎮 Into anime and games in my downtime
 * ☕ I like drinking coffee
+
 
 <!--
 **Shunades/Shunades** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
